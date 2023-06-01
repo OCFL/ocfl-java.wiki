@@ -1,12 +1,14 @@
 ## Attendees:
 * Arran Griffith
 * Becky Andresen
-* Rosalyn Metz
 * Dan Field
 * Peter Winkles
 * Birkin Diana
 * Daniel Salwerowicz
 * Tom Wrobel
+
+### Regrets:
+* Rosalyn Metz
 
 ## Notes:
 

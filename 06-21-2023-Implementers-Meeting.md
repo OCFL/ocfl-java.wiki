@@ -17,7 +17,7 @@ Wanted to try testing side-loading - using Simeon’s Python client
 
 Tom - to answer Oliver’s questions - you won’t be able to see them
 - Shared a view of ORA’s object layout in OCFL set up
-- Link to documentation they’ve created? Tom to add PDF to meeting notes
+- [ORA objects in OCFL.pdf](https://github.com/OCFL/ocfl-java/files/11821014/ORA.objects.in.OCFL.pdf)
 - Using a bit of rails code to create/send objects to the Fedora API??
 - Their advice to turn auto-versioning off and using single transactions to handle all of the work in one step
     - Hope is to get a slightly cleaner/leaner file system

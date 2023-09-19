@@ -1,4 +1,8 @@
+## Call-in Details
+* [Zoom](https://lyrasis.zoom.us/meeting/tZUsf-uurzgtGd2HAqeCrtVo5kV5iJ7zm3k3/ics?icsToken=98tyKuGprzMoHNWWtxqORpwcBYqga-7zmHZajacPtD70BgNBdjX5Y-l0Z7tVR8Ld)
+
 ## Attendees:
+* Andrew Woods - Harvard
 * 
 
 ### Regrets:

@@ -29,7 +29,7 @@
 ### Implementer Updates
 * Brown University - no real updates, largely because its working well and brown is still understaffed.  Brown is using this in production.  They have a thin http API on top of it. Brown University doesn't write to any cloud-storage, so have nothing to offer regarding those issues.
 * Wisconsin Madison - reaching out to the folks at IBM to update the CRT and run the tests.
-* Berlin State - OCFL is live now in their repository. It is just a metadata repository for now, but content is next.  they are still in the process of migrarting
+* Rostock - OCFL is live now in their repository. Currently it is just used for metadata, but content is next.  Colleagues of MyCoRe community  are still in the process of migrating.
 * Harvard - working on their repository, and generally OCFL java is working quite well for Harvard at scale.  they intend to turn on OCFL java's caching ability. one thing that harvard is hoping to be able to do is at some point be able to change the application at the higher level without having to migrate the data.  they just put out an RFP.  Brown indicates that they have a similar need. [Harvard documents related to their repository](https://sites.harvard.edu/drs-futures/)
 
 ## Next Meeting: Dec 20 @ 10am Eastern

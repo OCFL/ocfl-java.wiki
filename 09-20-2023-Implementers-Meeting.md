@@ -7,6 +7,7 @@
 
 ### Regrets:
 * Arran Griffith (attending iPres)
+* Dan Field (NLW Committments)
 
 ## Notes:
 

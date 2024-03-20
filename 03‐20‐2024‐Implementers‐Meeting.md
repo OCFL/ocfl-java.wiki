@@ -3,7 +3,6 @@
 
 ## Attendees:
 * Andrew Woods - Harvard
-* Rosalyn Metz
 * Robert Stephan
 * Peter Winckles
 * Becky A
@@ -13,6 +12,7 @@
 ### Regrets:
 * Birkin Diana
 * Chris Vicary
+* Rosalyn Metz
 
 ## Notes:
 

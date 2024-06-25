@@ -22,5 +22,5 @@
 
 ### Implementer Updates
 
-## Next Meeting: June 19 @ 10am Eastern - This is Juneteenth in the US/CAN
+## Next Meeting: September 18, 2024 @10am Eastern
 - Meetings occur quarterly on the 3rd Wednesday of the month

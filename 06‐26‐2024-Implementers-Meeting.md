@@ -26,19 +26,19 @@
 ### Implementer Updates
 #### (Robert) Storing file size 
 * details here: (Topic 1) https://pad.gwdg.de/yisaTsopRYm8L0GJ1qnG_g?both
-** Want to store file size in OCFL infrastructure
-*** Not sure how to go about this
-*** Tom has a solution from the OCFL way of things - OCFL extension (held in the fixity?) with latest version but is it supported with the java library
-**** Robert looking for a way within the java library to do it
-**** Can be stored in the digest possibly
-**** Seems reasonable to include this in the java library
-**** Robert will submit a PR to have it included
+* Want to store file size in OCFL infrastructure
+* Not sure how to go about this
+* Tom has a solution from the OCFL way of things - OCFL extension (held in the fixity?) with latest version but is it supported with the java library
+* Robert looking for a way within the java library to do it
+* Can be stored in the digest possibly
+* Seems reasonable to include this in the java library
+* Robert will submit a PR to have it included
 
 #### (Robert) Efficient Range Requests
 * details here: (Topic 2) https://pad.gwdg.de/yisaTsopRYm8L0GJ1qnG_g?both
-** Peter will take a look at the code
-*** Way it currently works is that you ca grab handles to lazy load the files you want, but maybe there is a way to modify the code to do a range request
-*** Currently only supports input streams
+* Peter will take a look at the code
+* Way it currently works is that you ca grab handles to lazy load the files you want, but maybe there is a way to modify the code to do a range request
+* Currently only supports input streams
 
 * Peter’s recommendation is going forward to just create issues in GitHub so that Peter can take a look more deeply
 

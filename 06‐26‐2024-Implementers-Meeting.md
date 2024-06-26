@@ -1,5 +1,5 @@
 ## Call-in Details
-* [Zoom](https://lyrasis.zoom.us/meeting/tZUsf-uurzgtGd2HAqeCrtVo5kV5iJ7zm3k3/ics?icsToken=98tyKuGprzMoHNWWtxqORpwcBYqga-7zmHZajacPtD70BgNBdjX5Y-l0Z7tVR8Ld)
+* https://lyrasis.zoom.us/j/81182613739?pwd=YzBlVVlKdGhGWU9iaS9zcU1oRlJWZz09
 
 ## Attendees:
 * Andrew Woods

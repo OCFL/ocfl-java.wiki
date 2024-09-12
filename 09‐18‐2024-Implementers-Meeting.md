@@ -3,7 +3,7 @@
 
 ## Attendees:
 
-## Regrets:
+### Regrets:
 
 ## Notes:
 

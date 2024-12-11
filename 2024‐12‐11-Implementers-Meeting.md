@@ -3,7 +3,7 @@
 
 ## Attendees:
 1. Andrew Woods (Harvard)
-1. ...
+1. Becky Andresen (University of Wisconsin–Madison)
 
 ### Regrets:
 

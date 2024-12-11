@@ -4,6 +4,9 @@
 ## Attendees:
 1. Andrew Woods (Harvard)
 1. Becky Andresen (University of Wisconsin–Madison)
+1. Robert Stephan (University of Rostock)
+1. Steve Daly (The National Archives, UK)
+1. Sam ?? (The National Archives, UK)
 
 ### Regrets:
 

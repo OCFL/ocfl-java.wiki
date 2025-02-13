@@ -29,7 +29,7 @@
 
 
 ### [Outstanding Issues/PR's](https://github.com/OCFL/ocfl-java/issues)
-* 
+* None
 
 
 ### Implementer Updates

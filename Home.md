@@ -14,3 +14,4 @@ Meeting notes related to the OCFL Java application are posted here.
 * [Dec 11, 2024](https://github.com/OCFL/ocfl-java/wiki/2024%E2%80%9012%E2%80%9011-Implementers-Meeting)
 * [Feb 13, 2025](https://github.com/OCFL/ocfl-java/wiki/2025%E2%80%9002%E2%80%9013-Implementers-Meeting)
 * [May 8, 2025](https://github.com/OCFL/ocfl-java/wiki/2025%E2%80%9005%E2%80%9008)
+* [Aug 13, 2025](https://github.com/OCFL/ocfl-java/wiki/Aug-13,-2025)

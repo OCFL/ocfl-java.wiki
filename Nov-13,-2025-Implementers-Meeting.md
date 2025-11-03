@@ -12,7 +12,7 @@
 - V2 Update? Editors?
 
 ### [Outstanding Issues/PR's](https://github.com/OCFL/ocfl-java/issues)
-- https://github.com/OCFL/ocfl-java/pull/127
+- Issues: https://github.com/OCFL/ocfl-java/issues
 
 ### Implementer Updates
 Fedora - Question for Peter re: https://github.com/fcrepo/fcrepo/issues/2159

@@ -2,7 +2,7 @@
 - https://lyrasis.zoom.us/j/86203054844?pwd=IdXWp2EV0aQkmPFpafpDhTCrteabNJ.1
 
 ## Attendees:
-
+- Jan van Mansum (DANS)
 ### Regrets:
 
 ## Agenda and Notes:

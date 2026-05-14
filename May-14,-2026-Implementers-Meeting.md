@@ -10,9 +10,9 @@
 ### Announcements:
 - Updates?
 
-### [Outstanding Issues/PR's](https://github.com/OCFL/ocfl-java/issues)
+### Outstanding Issues/PR's
 - Issues: https://github.com/OCFL/ocfl-java/issues
-
+- Open PR's: https://github.com/OCFL/ocfl-java/pulls
 ### Implementer Updates:
 
 ## Next Meeting: August 13, 2026 @ 10am Eastern

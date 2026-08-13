@@ -6,7 +6,7 @@
 - Rosalyn Metz
 - Dan Field
 - Arran Griffith
-- RObert Stephan
+- Robert Stephan
 
 ### Regrets:
 

@@ -15,10 +15,11 @@
 
 ### Outstanding Issues/PR's
 - Issues: https://github.com/OCFL/ocfl-java/issues
+
+- Open PR's: https://github.com/OCFL/ocfl-java/pulls
    - https://github.com/OCFL/ocfl-java/pull/156
    - https://github.com/OCFL/ocfl-java/pull/155
    - https://github.com/OCFL/ocfl-java/pull/154
-- Open PR's: https://github.com/OCFL/ocfl-java/pulls
 
 ### New Topics for Discussion
 - **Merge Release Practices:** In our last meeting we decided that maintainers can handle PR merges, while Peter would remain responsible for publishing to Maven. How should we change that process moving forward?

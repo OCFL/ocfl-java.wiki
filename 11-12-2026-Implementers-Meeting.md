@@ -6,6 +6,8 @@
 * Dan Field
 * Rosalyn Metz
 * Arran Griffith
+* Julian Morley
+* Ben Pennell
 
 ### Regrets:
 

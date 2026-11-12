@@ -17,3 +17,4 @@ Meetings
 * [Nov 13, 2025](https://github.com/OCFL/ocfl-java/wiki/Nov-13,-2025-Implementers-Meeting)
 * [May 14, 2026](https://github.com/OCFL/ocfl-java/wiki/May-14,-2026-Implementers-Meeting)
 * [Aug 13, 2026](https://github.com/OCFL/ocfl-java/wiki/August-13,-2026-Implementers-Meeting)
+* [Nov 12, 2026](https://github.com/OCFL/ocfl-java/wiki/11-12-2026-Implementers-Meeting)
